@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E-mail já cadastrado</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+    }
+
+    body {
+        min-height: 100vh;
+        background: linear-gradient(135deg, #0f172a, #1e293b);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #fff;
+    }
+
+    .container {
+        background: rgba(255, 255, 255, 0.05);
+        padding: 40px 50px;
+        border-radius: 20px;
+        text-align: center;
+        box-shadow: 0 0 25px rgba(0, 0, 0, 0.4);
+        backdrop-filter: blur(10px);
+        max-width: 400px;
+        width: 90%;
+    }
+
+    .icon {
+        font-size: 60px;
+        color: #f87171;
+        margin-bottom: 20px;
+        animation: pulse 1.5s infinite;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+        margin-bottom: 10px;
+    }
+
+    p {
+        font-size: 1rem;
+        margin-bottom: 25px;
+        color: #cbd5e1;
+    }
+
+    .btn {
+        background: #f87171;
+        color: white;
+        border: none;
+        padding: 12px 30px;
+        border-radius: 30px;
+        cursor: pointer;
+        font-size: 1rem;
+        font-weight: 500;
+        transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+        background: #ef4444;
+        transform: scale(1.05);
+        box-shadow: 0 0 15px rgba(239, 68, 68, 0.6);
+    }
+
+    @keyframes pulse {
+        0% { transform: scale(1); opacity: 1; }
+        50% { transform: scale(1.1); opacity: 0.8; }
+        100% { transform: scale(1); opacity: 1; }
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div class="icon">⚠️</div>
+    <h1>E-mail já cadastrado</h1>
+    <p>O endereço de e-mail informado já está sendo usado. Tente outro ou faça login para continuar.</p>
+<button class="btn" onclick="window.location.href='register.php'">Voltar ao cadastro</button>
+<button class="btn" style="background:#60a5fa; margin-left:10px;" onclick="window.location.href='login.php'">Ir para login</button>
+</div>
+
+</body>
+</html>
